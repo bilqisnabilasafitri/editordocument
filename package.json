@@ -1,0 +1,31 @@
+{
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite",
+        "collab": "node server.js"
+    },
+    "devDependencies": {
+        "@tailwindcss/vite": "^4.0.0",
+        "axios": "^1.7.4",
+        "concurrently": "^9.0.1",
+        "laravel-echo": "^2.3.4",
+        "laravel-vite-plugin": "^1.2.0",
+        "pusher-js": "^8.5.0",
+        "tailwindcss": "^4.0.0",
+        "vite": "^6.0.11"
+    },
+    "dependencies": {
+        "@hocuspocus/provider": "^2.15.3",
+        "@hocuspocus/server": "^2.15.3",
+        "@tiptap/core": "^2.27.2",
+        "@tiptap/extension-collaboration": "^2.27.2",
+        "@tiptap/extension-collaboration-cursor": "^2.26.2",
+        "@tiptap/pm": "^2.27.2",
+        "@tiptap/starter-kit": "^2.27.2",
+        "bootstrap": "^5.3.8",
+        "y-websocket": "^3.0.0",
+        "yjs": "^13.6.30"
+    }
+}
